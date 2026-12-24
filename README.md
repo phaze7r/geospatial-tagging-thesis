@@ -13,6 +13,7 @@ because the base method's list of 227 tags has no entry for everyday places such
 ## Try it
 
 The thesis model is also a small web page, the **place tagger**: https://geo.texventory.tech/
+
 Type a description that does not name the place ("a quiet spot in F-7 with good cold coffee") and it ranks all 408 tags, shows
 the adjectives behind each one and how sure the model is. Access is by invitation code, and the page has a form to request one.
 It runs on the author's laptop, so it can serve only a few people at once and is offline whenever the laptop is. The receipt on the
